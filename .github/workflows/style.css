@@ -1,0 +1,121 @@
+/* Styling Umum */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #004d99; /* Biru gelap khas sekolah */
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+section h2 {
+    color: #004d99;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #ffcc00; /* Garis kuning sebagai pemisah */
+    display: inline-block;
+    padding-bottom: 5px;
+    width: 100%;
+}
+
+/* Styling Galeri Foto */
+.photo-grid {
+    display: grid;
+    /* Membuat grid 5 kolom di layar besar, 2 kolom di layar sedang */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    justify-content: center;
+}
+
+.photo-item {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 150px; /* Tinggi foto seragam */
+    object-fit: cover; /* Memastikan gambar menutupi area tanpa terdistorsi */
+    display: block;
+}
+
+.caption {
+    padding: 10px 5px;
+    margin: 0;
+    font-size: 0.9em;
+    color: #555;
+    font-weight: bold;
+}
+
+/* Styling Kontak dan Tombol */
+.contact {
+    text-align: center;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #ffcc00;
+    color: #004d99;
+    padding: 10px 20px;
+    margin-top: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e6b800;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #333;
+    color: white;
+    margin-top: 20px;
+}
+
+/* Media Queries untuk Responsif */
+@media (max-width: 768px) {
+    .photo-grid {
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); /* 2 kolom di HP */
+    }
+}
